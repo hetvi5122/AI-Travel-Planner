@@ -1,0 +1,6 @@
+{
+  "name": "Holidays Plan",
+  "description": "AI Travel Planner for tailored Indian and global itineraries with intelligent route validation, customizable budget, and AI travel assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

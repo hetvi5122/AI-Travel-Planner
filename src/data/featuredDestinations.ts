@@ -1,0 +1,192 @@
+import { DestinationCard } from '../types';
+
+export const FEATURED_DESTINATIONS: DestinationCard[] = [
+  // INDIA - HERITAGE / ROMANTIC
+  {
+    id: 'jaipur-rajasthan',
+    name: 'Jaipur, Rajasthan',
+    stateOrCountry: 'Rajasthan',
+    country: 'India',
+    tagline: 'The Pink City of Palaces & Forts',
+    imageUrl: 'https://images.unsplash.com/photo-1477587458883-47145ed94245?auto=format&fit=crop&w=800&q=80',
+    rating: 4.9,
+    reviewsCount: 1240,
+    bestMonths: 'Oct - Mar',
+    avgBudgetPerDay: 4500,
+    vibe: ['Heritage', 'Romantic', 'Family'],
+    popularFor: ['Hawa Mahal', 'Amber Fort', 'City Palace', 'Chokhi Dhani', 'Royal Rajasthani Thali']
+  },
+  {
+    id: 'udaipur-city-of-lakes',
+    name: 'Udaipur, Rajasthan',
+    stateOrCountry: 'Rajasthan',
+    country: 'India',
+    tagline: 'Venice of the East: Romantic Lake Palaces',
+    imageUrl: 'https://images.unsplash.com/photo-1615836245337-f5b9b2303f10?auto=format&fit=crop&w=800&q=80',
+    rating: 4.9,
+    reviewsCount: 1420,
+    bestMonths: 'Sep - Mar',
+    avgBudgetPerDay: 6000,
+    vibe: ['Romantic', 'Heritage', 'Family'],
+    popularFor: ['Lake Pichola', 'City Palace', 'Jag Mandir', 'Bagore Ki Haveli', 'Rooftop Dining']
+  },
+  {
+    id: 'varanasi-ghats',
+    name: 'Varanasi, Uttar Pradesh',
+    stateOrCountry: 'Uttar Pradesh',
+    country: 'India',
+    tagline: 'Spiritual Heart of India & Ancient Ghats',
+    imageUrl: 'https://images.unsplash.com/photo-1561361513-2d000a50f0dc?auto=format&fit=crop&w=800&q=80',
+    rating: 4.85,
+    reviewsCount: 1100,
+    bestMonths: 'Oct - Mar',
+    avgBudgetPerDay: 3500,
+    vibe: ['Heritage', 'Spiritual'],
+    popularFor: ['Dashashwamedh Ghat Aarti', 'Kashi Vishwanath', 'Sunrise Boat Ride', 'Sarnath']
+  },
+
+  // INDIA - BEACH / ADVENTURE / NATURE
+  {
+    id: 'goa-beaches',
+    name: 'Goa',
+    stateOrCountry: 'Goa',
+    country: 'India',
+    tagline: 'Sun-kissed Beaches & Portuguese Heritage',
+    imageUrl: 'https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?auto=format&fit=crop&w=800&q=80',
+    rating: 4.8,
+    reviewsCount: 2100,
+    bestMonths: 'Nov - Feb',
+    avgBudgetPerDay: 5000,
+    vibe: ['Beach', 'Nightlife', 'Adventure'],
+    popularFor: ['Baga Beach', 'Dudhsagar Waterfalls', 'Anjuna Market', 'Water Sports', 'Seafood Shack']
+  },
+  {
+    id: 'leh-ladakh',
+    name: 'Leh-Ladakh',
+    stateOrCountry: 'Ladakh',
+    country: 'India',
+    tagline: 'High Passes, Monasteries & Azure Lakes',
+    imageUrl: 'https://images.unsplash.com/photo-1581793745862-99fde7fa73d2?auto=format&fit=crop&w=800&q=80',
+    rating: 4.95,
+    reviewsCount: 980,
+    bestMonths: 'May - Sep',
+    avgBudgetPerDay: 6500,
+    vibe: ['Adventure', 'Nature', 'Heritage'],
+    popularFor: ['Pangong Tso Lake', 'Nubra Valley', 'Khardung La Pass', 'Monasteries', 'Stargazing']
+  },
+  {
+    id: 'kerala-backwaters',
+    name: 'Munnar & Alleppey',
+    stateOrCountry: 'Kerala',
+    country: 'India',
+    tagline: 'Tea Gardens & Houseboat Cruises',
+    imageUrl: 'https://images.unsplash.com/photo-1602216056096-3b40cc0c9944?auto=format&fit=crop&w=800&q=80',
+    rating: 4.9,
+    reviewsCount: 1850,
+    bestMonths: 'Sep - Mar',
+    avgBudgetPerDay: 5500,
+    vibe: ['Nature', 'Romantic', 'Beach'],
+    popularFor: ['Houseboat Stay', 'Tea Plantations', 'Eravikulam National Park', 'Ayurvedic Spa']
+  },
+  {
+    id: 'darjeeling-west-bengal',
+    name: 'Darjeeling, West Bengal',
+    stateOrCountry: 'West Bengal',
+    country: 'India',
+    tagline: 'Queen of the Hills & Kanchenjunga Vistas',
+    imageUrl: 'https://images.unsplash.com/photo-1544735716-392fe2489ffa?auto=format&fit=crop&w=800&q=80',
+    rating: 4.9,
+    reviewsCount: 1650,
+    bestMonths: 'Mar - May & Oct - Nov',
+    avgBudgetPerDay: 4000,
+    vibe: ['Nature', 'Heritage', 'Romantic'],
+    popularFor: ['Tiger Hill Sunrise', 'Darjeeling Himalayan Railway (Toy Train)', 'Happy Valley Tea Estate', 'Batasia Loop', 'Mall Road & Tibetan Momos']
+  },
+
+  // INTERNATIONAL - ROMANTIC / HERITAGE / BEACH / ADVENTURE
+  {
+    id: 'dubai-uae',
+    name: 'Dubai, UAE',
+    stateOrCountry: 'Dubai',
+    country: 'International',
+    tagline: 'Futuristic Skyscrapers & Desert Safaris',
+    imageUrl: 'https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=800&q=80',
+    rating: 4.88,
+    reviewsCount: 2900,
+    bestMonths: 'Nov - Mar',
+    avgBudgetPerDay: 12000,
+    vibe: ['Adventure', 'Romantic', 'Family'],
+    popularFor: ['Burj Khalifa', 'Dubai Mall Fountain', 'Red Dune Desert Safari', 'Museum of the Future']
+  },
+  {
+    id: 'paris-france',
+    name: 'Paris, France',
+    stateOrCountry: 'Île-de-France',
+    country: 'International',
+    tagline: 'City of Lights: Art, Eiffel Tower & Romance',
+    imageUrl: 'https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&w=800&q=80',
+    rating: 4.92,
+    reviewsCount: 4100,
+    bestMonths: 'Apr - Jun & Sep - Nov',
+    avgBudgetPerDay: 18000,
+    vibe: ['Romantic', 'Heritage'],
+    popularFor: ['Eiffel Tower', 'Louvre Museum', 'Seine River Cruise', 'Montmartre', 'French Dining']
+  },
+  {
+    id: 'bali-indonesia',
+    name: 'Bali, Indonesia',
+    stateOrCountry: 'Bali',
+    country: 'International',
+    tagline: 'Island of Gods: Tropical Beaches & Rice Terraces',
+    imageUrl: 'https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&w=800&q=80',
+    rating: 4.9,
+    reviewsCount: 3400,
+    bestMonths: 'Apr - Oct',
+    avgBudgetPerDay: 8500,
+    vibe: ['Beach', 'Romantic', 'Adventure'],
+    popularFor: ['Tegallalang Rice Terrace', 'Uluwatu Temple', 'Nusa Penida', 'Beach Clubs']
+  },
+  {
+    id: 'singapore',
+    name: 'Singapore',
+    stateOrCountry: 'Singapore',
+    country: 'International',
+    tagline: 'Garden City in a Futuristic Wonderland',
+    imageUrl: 'https://images.unsplash.com/photo-1525625293386-3f8f99389edd?auto=format&fit=crop&w=800&q=80',
+    rating: 4.91,
+    reviewsCount: 2800,
+    bestMonths: 'Year Round',
+    avgBudgetPerDay: 14000,
+    vibe: ['Family', 'Heritage', 'Adventure'],
+    popularFor: ['Marina Bay Sands', 'Gardens by the Bay', 'Universal Studios', 'Night Safari']
+  },
+  {
+    id: 'maldives',
+    name: 'Maldives Islands',
+    stateOrCountry: 'Maldives',
+    country: 'International',
+    tagline: 'Overwater Bungalows & Turquoise Lagoons',
+    imageUrl: 'https://images.unsplash.com/photo-1514282401047-d79a71a590e8?auto=format&fit=crop&w=800&q=80',
+    rating: 4.96,
+    reviewsCount: 1950,
+    bestMonths: 'Nov - Apr',
+    avgBudgetPerDay: 22000,
+    vibe: ['Beach', 'Romantic'],
+    popularFor: ['Overwater Villa', 'Snorkeling with Turtles', 'Sunset Cruise', 'Bioluminescent Beach']
+  },
+  {
+    id: 'switzerland-alps',
+    name: 'Interlaken, Switzerland',
+    stateOrCountry: 'Bernese Oberland',
+    country: 'International',
+    tagline: 'Alpine Wonder: Majestic Peaks & Glacier Lakes',
+    imageUrl: 'https://images.unsplash.com/photo-1530122037265-a5f1f91d3b99?auto=format&fit=crop&w=800&q=80',
+    rating: 4.94,
+    reviewsCount: 1600,
+    bestMonths: 'May - Sep & Dec - Mar',
+    avgBudgetPerDay: 25000,
+    vibe: ['Adventure', 'Romantic', 'Nature'],
+    popularFor: ['Jungfraujoch Top of Europe', 'Lake Brienz Cruise', 'Paragliding', 'Matterhorn Express']
+  }
+];
+
